@@ -49,3 +49,12 @@ h1{
 #club{
     color:#3b82f6;
 }
+a{
+    text-decoration: none;
+    color:#3b82f6;
+}
+#top{
+    position:relative;
+    top:-800px;
+    left:0px;
+}

@@ -4,9 +4,9 @@ An unofficial website i made during my winter break to practice HTML, CSS and Ja
 
 ## Built With
 
--HTML
--CSS
--JavaScript
+- HTML
+- CSS
+- JavaScript
 
 ## Note
 
